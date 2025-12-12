@@ -1,0 +1,20 @@
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\bin\Debug\Ayurvadic Management.exe.config
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\bin\Debug\Ayurvadic Management.exe
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\bin\Debug\Ayurvadic Management.pdb
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic Management.csproj.AssemblyReference.cache
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic_Management.Properties.Resources.resources
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic Management.csproj.GenerateResource.cache
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic Management.csproj.CoreCompileInputs.cache
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic Management.exe
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic Management.pdb
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic_Management.Login.resources
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic_Management.Patient_Management.resources
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic_Management.Appointments.resources
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic_Management.Manage_Doctors.resources
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic_Management.Manage_Patients.resources
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\bin\Debug\Ayurvadic Management.exe.manifest
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\bin\Debug\Ayurvadic Management.application
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic Management.exe.manifest
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic Management.application
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic_Management.History.resources
+C:\Users\nethm\Desktop\C#\Ayurvadic Management\Ayurvadic Management\obj\Debug\Ayurvadic_Management.Doctor_Details.resources
